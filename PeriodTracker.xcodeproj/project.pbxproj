@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1A01F0542FEE100F00AA3D01 /* Plan.md in Resources */ = {isa = PBXBuildFile; fileRef = 1A01F0522FEE0FFF00AA3D01 /* Plan.md */; };
+		2F2A01012FEE300000AA3D01 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 2F2A01002FEE300000AA3D01 /* FirebaseAuth */; };
+		2F2A01032FEE300000AA3D01 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 2F2A01022FEE300000AA3D01 /* FirebaseDatabase */; };
+		2F2A01062FEE300000AA3D01 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2F2A01052FEE300000AA3D01 /* FirebaseCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1A01F0362FED3CDC00AA3D01 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +34,7 @@
 		1A01F0282FED3CD900AA3D01 /* PeriodTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PeriodTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1A01F0352FED3CDC00AA3D01 /* PeriodTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PeriodTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1A01F03F2FED3CDC00AA3D01 /* PeriodTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PeriodTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A01F0522FEE0FFF00AA3D01 /* Plan.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Plan.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +60,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2F2A01012FEE300000AA3D01 /* FirebaseAuth in Frameworks */,
+				2F2A01032FEE300000AA3D01 /* FirebaseDatabase in Frameworks */,
+				2F2A01062FEE300000AA3D01 /* FirebaseCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,6 +86,7 @@
 		1A01F01F2FED3CD900AA3D01 = {
 			isa = PBXGroup;
 			children = (
+				1A01F0522FEE0FFF00AA3D01 /* Plan.md */,
 				1A01F02A2FED3CD900AA3D01 /* PeriodTracker */,
 				1A01F0382FED3CDC00AA3D01 /* PeriodTrackerTests */,
 				1A01F0422FED3CDC00AA3D01 /* PeriodTrackerUITests */,
@@ -112,6 +124,9 @@
 			);
 			name = PeriodTracker;
 			packageProductDependencies = (
+				2F2A01002FEE300000AA3D01 /* FirebaseAuth */,
+				2F2A01022FEE300000AA3D01 /* FirebaseDatabase */,
+				2F2A01052FEE300000AA3D01 /* FirebaseCore */,
 			);
 			productName = PeriodTracker;
 			productReference = 1A01F0282FED3CD900AA3D01 /* PeriodTracker.app */;
@@ -195,6 +210,9 @@
 			);
 			mainGroup = 1A01F01F2FED3CD900AA3D01;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2F2A01042FEE300000AA3D01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1A01F0292FED3CD900AA3D01 /* Products */;
 			projectDirPath = "";
@@ -212,6 +230,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1A01F0542FEE100F00AA3D01 /* Plan.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -558,6 +577,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2F2A01042FEE300000AA3D01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2F2A01002FEE300000AA3D01 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2F2A01042FEE300000AA3D01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		2F2A01022FEE300000AA3D01 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2F2A01042FEE300000AA3D01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		2F2A01052FEE300000AA3D01 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2F2A01042FEE300000AA3D01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1A01F0202FED3CD900AA3D01 /* Project object */;
 }
